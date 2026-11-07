@@ -1,0 +1,35 @@
+{
+  "name": "artist-build",
+  "version": "1.0.0",
+  "description": "Run Artist Build, the CRM for talent managers, from ChatGPT and Codex: deals, artists, brands, contacts, campaigns, contracts, Xero invoices and the inbox, with the same tools and permissions as Scooter.",
+  "author": {
+    "name": "Artist Build",
+    "url": "https://artist.build"
+  },
+  "homepage": "https://artist.build",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Artist Build",
+    "shortDescription": "CRM for talent managers",
+    "longDescription": "Artist Build is the CRM for talent managers and agencies. Connect it to ask about your artists, deals, brands, contacts, campaigns, contracts, Xero invoices and inbox, and to prepare changes to the CRM. You sign in to Artist Build and choose your workspace; the connection acts as you, with your role and your artists. By default every change waits for you to approve it in Artist Build and is recorded against you. Most changes can be undone for seven days; deletions and sent emails cannot.",
+    "developerName": "Artist Build",
+    "category": "Productivity",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "websiteURL": "https://artist.build",
+    "supportURL": "https://artist.build/help",
+    "privacyPolicyURL": "https://artist.build/privacy",
+    "termsOfServiceURL": "https://artist.build/terms",
+    "defaultPrompt": [
+      "Which deals are in contract negotiation, and what is each worth?",
+      "What's coming up for my artists this week?",
+      "Which deals are missing a contract or an invoice?"
+    ],
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  }
+}

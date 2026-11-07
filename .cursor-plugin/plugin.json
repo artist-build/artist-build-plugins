@@ -1,0 +1,22 @@
+{
+  "name": "artist-build",
+  "displayName": "Artist Build",
+  "description": "Run Artist Build, the CRM for talent managers, from Cursor: deals, artists, brands, contacts, campaigns, contracts, Xero invoices and the inbox, with the same tools and permissions as Scooter.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Artist Build",
+    "url": "https://artist.build"
+  },
+  "homepage": "https://artist.build",
+  "keywords": [
+    "crm",
+    "talent management",
+    "artists",
+    "influencer",
+    "deals",
+    "xero"
+  ],
+  "mcpServers": "./mcp.json",
+  "skills": "./skills",
+  "license": "MIT"
+}

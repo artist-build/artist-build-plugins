@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "artist-build": {
+      "type": "http",
+      "url": "https://artist.build/api/mcp"
+    }
+  }
+}
