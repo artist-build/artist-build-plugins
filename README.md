@@ -12,7 +12,7 @@ role and your artists.
 
 By default the agent prepares changes and you approve them in Artist Build.
 You can let a connection apply changes without your review on the sign-in
-screen, in Settings > Scooter > Connect an AI agent, or by asking the agent
+screen, in Settings > Integrations > AI apps, or by asking the agent
 (it sends you a link to confirm; an agent can never grant itself that). Ask it
 to go back to approval and it switches straight away. Viewers and bookkeepers
 always approve in the app.
@@ -100,7 +100,7 @@ Cursor shows a Connect button for the server; sign in there.
 
 ## Connect with a token instead
 
-Create a token in Settings > Scooter > Connect an AI agent. It is shown once,
+Create a token in Settings > Integrations > AI apps. It is shown once,
 with copy-ready setup for each agent, for example:
 
 ```bash
